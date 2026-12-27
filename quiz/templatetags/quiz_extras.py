@@ -48,7 +48,7 @@ def standard_ref(text):
 def to_html(text, autoescape=None):
     return mark_safe(
         markdown.markdown(
-            standard_ref(text), extensions=['nl2br', 'pymdownx.superfences']
+            standard_ref(text), extensions=['nl2br', 'pymdownx.superfences', 'tables']
         )
     )
 
